@@ -1,0 +1,6 @@
+{
+  "name": "Toolbench",
+  "description": "Fast, local-first online tools for developers, designers, and writers—format JSON, inspect JWTs, verify color contrast, test regex, generate CSS, and compare text in one clean workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
